@@ -14,6 +14,9 @@ tags `vX.Y.Z`. `scripts/changelog.ts` parses this file for the release script, a
 
 ## [Unreleased]
 
+### Security
+- A library behind error reporting got a security fix. Nothing changes for you.
+
 ## [0.72.0] - 2026-10-21
 
 ### Added
