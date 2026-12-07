@@ -44,7 +44,7 @@ jobs:
           if [ -z "$version" ]; then echo "::error file=Dockerfile::FROM node:N-slim AS build not found"; exit 1; fi
           echo "version=$version" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.0.0 (SHA-pinned)
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.0.0 (SHA-pinned)
         with:
           node-version: ${{ steps.node.outputs.version }}
           cache: npm
