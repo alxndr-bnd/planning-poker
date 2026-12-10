@@ -201,7 +201,10 @@ function localDate(d: Date): string {
   return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
 }
 
-export function main(argv: string[], path: string = CHANGELOG_PATH): number {
+// Always the repository's own CHANGELOG.md: no caller-supplied path reaches the file
+// read or write (Aikido SAST, file inclusion).
+export function main(argv: string[]): number {
+  const path = CHANGELOG_PATH;
   const [cmd = "check", ...args] = argv;
   try {
     const text = readFileSync(path, "utf-8");
