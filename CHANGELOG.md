@@ -14,6 +14,8 @@ tags `vX.Y.Z`. `scripts/changelog.ts` parses this file for the release script, a
 
 ## [Unreleased]
 
+## [0.75.0] - 2026-12-28
+
 ### Added
 - The "Other projects" line has a new link: Autoelektričar, car diagnostics and an auto electrician in Novi Sad.
 
@@ -165,7 +167,8 @@ tags `vX.Y.Z`. `scripts/changelog.ts` parses this file for the release script, a
 - Room members cannot take over each other's seat, and one client cannot overload the server.
 - Security headers are on, and dependencies are up to date.
 
-[Unreleased]: https://github.com/alxndr-bnd/planning-poker/compare/v0.74.0...HEAD
+[Unreleased]: https://github.com/alxndr-bnd/planning-poker/compare/v0.75.0...HEAD
+[0.75.0]: https://github.com/alxndr-bnd/planning-poker/compare/v0.74.0...v0.75.0
 [0.74.0]: https://github.com/alxndr-bnd/planning-poker/compare/v0.73.0...v0.74.0
 [0.73.0]: https://github.com/alxndr-bnd/planning-poker/compare/v0.72.0...v0.73.0
 [0.72.0]: https://github.com/alxndr-bnd/planning-poker/compare/v0.71.0...v0.72.0
