@@ -152,5 +152,7 @@ MIT
   · [source](https://github.com/alxndr-bnd/javi)
 - **Serbito** — classifieds in Serbia:
   [serbito.rs](https://serbito.rs/?utm_source=github&utm_medium=crosspromo&utm_campaign=readme)
+- **Autoelektričar** — car diagnostics and auto electrician in Novi Sad:
+  [autoelektricar.serbito.rs](https://autoelektricar.serbito.rs/en)
 
 Made by [No Handoff](https://www.linkedin.com/company/nohandoff/).

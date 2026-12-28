@@ -16,15 +16,32 @@ export const CROSSPROMO_UTM = "utm_source=poker&utm_medium=crosspromo&utm_campai
  *  sees visits from poker apart from the general cross-promo. */
 export const JAVI_UTM = "utm_source=poker&utm_medium=crosslink&utm_campaign=javi&utm_content=footer";
 
-export const OTHER_PROJECTS: readonly {
+export interface Project {
   name: string;
   url: string;
   blurb: StringKey;
+  /** Its own UTM instead of CROSSPROMO_UTM; "" links to the clean URL. */
   utm?: string;
-}[] = [
+  /** Pages in other languages; a language that is not here gets `url`. */
+  urls?: Partial<Record<Lang, string>>;
+}
+
+export const OTHER_PROJECTS: readonly Project[] = [
   { name: "Serbito GTD", url: "https://gtd.serbito.rs/", blurb: "crosspromo.gtd" },
   { name: "Javi", url: "https://javi.serbito.rs/", blurb: "crosspromo.javi", utm: JAVI_UTM },
   { name: "Serbito", url: "https://serbito.rs/", blurb: "crosspromo.serbito" },
+  // Clean URLs on purpose: the site reads no UTM (cookieless analytics), and Google should
+  // find its canonical pages, in the reader's language, not a copy with a query string.
+  {
+    name: "Autoelektričar",
+    url: "https://autoelektricar.serbito.rs/en",
+    urls: {
+      sr: "https://autoelektricar.serbito.rs/",
+      ru: "https://autoelektricar.serbito.rs/ru",
+    },
+    blurb: "crosspromo.auto",
+    utm: "",
+  },
 ];
 
 export const MADE_BY = {
@@ -35,9 +52,13 @@ export const MADE_BY = {
 const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-/** The link target of a product: its own UTM if it has one, else the footer cross-promo UTM. */
-export const projectHref = (p: { url: string; utm?: string }) =>
-  `${p.url}?${p.utm ?? CROSSPROMO_UTM}`;
+/** The link target of a product for a page language: its own UTM if it has one (none for ""),
+ *  else the footer cross-promo UTM. */
+export const projectHref = (p: Pick<Project, "url" | "utm" | "urls">, lang: Lang = "en") => {
+  const url = p.urls?.[lang] ?? p.url;
+  const utm = p.utm ?? CROSSPROMO_UTM;
+  return utm ? `${url}?${utm}` : url;
+};
 
 const link = (href: string, text: string) =>
   `<a href="${esc(href)}" rel="noopener">${esc(text)}</a>`;
@@ -52,7 +73,7 @@ export function pageLang(html: string): Lang {
 export function renderCrossPromo(lang: Lang): string {
   const title = t(lang, "crosspromo.title");
   const items = OTHER_PROJECTS.map(
-    (p) => `${link(projectHref(p), p.name)} — ${esc(t(lang, p.blurb))}`,
+    (p) => `${link(projectHref(p, lang), p.name)} — ${esc(t(lang, p.blurb))}`,
   ).join(" · ");
   const [before, after] = t(lang, "crosspromo.madeBy").split("{name}");
   return (

@@ -48,6 +48,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.gtd": "Gestor de tareas GTD gratuito con bot de Telegram",
     "crosspromo.javi": "Notificaciones de entrega para pequeñas empresas en Serbia",
     "crosspromo.serbito": "Anuncios clasificados en Serbia",
+    "crosspromo.auto": "Diagnóstico de coches y electricista de automóviles en Novi Sad",
     "crosspromo.madeBy": "Hecho por {name}",
   },
   de: {
@@ -92,6 +93,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.gtd": "Kostenloser GTD-Aufgabenmanager mit Telegram-Bot",
     "crosspromo.javi": "Lieferbenachrichtigungen für kleine Unternehmen in Serbien",
     "crosspromo.serbito": "Kleinanzeigen in Serbien",
+    "crosspromo.auto": "Fahrzeugdiagnose und Autoelektrik in Novi Sad",
     "crosspromo.madeBy": "Entwickelt von {name}",
   },
   fr: {
@@ -136,6 +138,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.gtd": "Gestionnaire de tâches GTD gratuit avec bot Telegram",
     "crosspromo.javi": "Notifications de livraison pour les petites entreprises en Serbie",
     "crosspromo.serbito": "Petites annonces en Serbie",
+    "crosspromo.auto": "Diagnostic automobile et électricien auto à Novi Sad",
     "crosspromo.madeBy": "Réalisé par {name}",
   },
   pt: {
@@ -180,6 +183,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.gtd": "Gerenciador de tarefas GTD gratuito com bot do Telegram",
     "crosspromo.javi": "Notificações de entrega para pequenas empresas na Sérvia",
     "crosspromo.serbito": "Classificados na Sérvia",
+    "crosspromo.auto": "Diagnóstico automotivo e autoelétrica em Novi Sad",
     "crosspromo.madeBy": "Feito por {name}",
   },
   ru: {
@@ -255,6 +259,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.gtd": "Бесплатный GTD-менеджер задач с Telegram-ботом",
     "crosspromo.javi": "Уведомления о доставке для малого бизнеса в Сербии",
     "crosspromo.serbito": "Объявления в Сербии",
+    "crosspromo.auto": "Диагностика машин и автоэлектрик в Нови-Саде",
     "crosspromo.madeBy": "Сделано в {name}",
   },
   sr: {
@@ -299,6 +304,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.gtd": "Besplatni GTD menadžer zadataka sa Telegram botom",
     "crosspromo.javi": "Obaveštenja o dostavi za mala preduzeća u Srbiji",
     "crosspromo.serbito": "Mali oglasi u Srbiji",
+    "crosspromo.auto": "Dijagnostika automobila i autoelektrika u Novom Sadu",
     "crosspromo.madeBy": "Napravio {name}",
   },
   ja: {
@@ -343,6 +349,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.gtd": "Telegram ボット付きの無料 GTD タスク管理ツール",
     "crosspromo.javi": "セルビアの小規模事業者向け配達通知",
     "crosspromo.serbito": "セルビアのクラシファイド広告",
+    "crosspromo.auto": "ノヴィ・サドの自動車診断・電装サービス",
     "crosspromo.madeBy": "制作: {name}",
   },
   zh: {
@@ -387,6 +394,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.gtd": "带 Telegram 机器人的免费 GTD 任务管理器",
     "crosspromo.javi": "面向塞尔维亚小企业的配送通知",
     "crosspromo.serbito": "塞尔维亚分类信息",
+    "crosspromo.auto": "诺维萨德的汽车检测与汽车电路维修",
     "crosspromo.madeBy": "由 {name} 打造",
   },
 };

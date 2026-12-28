@@ -96,6 +96,7 @@ export const EN = {
   "crosspromo.gtd": "Free GTD task manager with a Telegram bot",
   "crosspromo.javi": "Delivery notifications for small businesses in Serbia",
   "crosspromo.serbito": "Classifieds in Serbia",
+  "crosspromo.auto": "Car diagnostics and auto electrician in Novi Sad",
   "crosspromo.madeBy": "Made by {name}",
 } as const;
 

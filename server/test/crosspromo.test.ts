@@ -36,12 +36,13 @@ const hrefs = (html: string) =>
   [...html.matchAll(/<a href="([^"]+)"/g)].map((m) => m[1].replace(/&amp;/g, "&"));
 
 describe('"Other projects" cross-promo block (SERBITO-264)', () => {
-  it("lists GTD, Javi and Serbito plus the No Handoff credit, every link with the footer UTM", () => {
+  it("lists GTD, Javi, Serbito and Autoelektričar plus the No Handoff credit, links with the footer UTM", () => {
     const html = renderCrossPromo("en");
     expect(hrefs(html)).toEqual([
       `https://gtd.serbito.rs/?${CROSSPROMO_UTM}`,
       `https://javi.serbito.rs/?${JAVI_UTM}`,
       `https://serbito.rs/?${CROSSPROMO_UTM}`,
+      "https://autoelektricar.serbito.rs/en",
       `https://www.linkedin.com/company/nohandoff/?${CROSSPROMO_UTM}`,
     ]);
     expect(CROSSPROMO_UTM).toBe("utm_source=poker&utm_medium=crosspromo&utm_campaign=footer");
@@ -53,8 +54,20 @@ describe('"Other projects" cross-promo block (SERBITO-264)', () => {
     expect(html).toContain(">Serbito GTD</a> — Free GTD task manager with a Telegram bot");
     expect(html).toContain("Javi</a> — Delivery notifications for small businesses in Serbia");
     expect(html).toContain("Serbito</a> — Classifieds in Serbia");
+    expect(html).toContain(
+      "Autoelektričar</a> — Car diagnostics and auto electrician in Novi Sad",
+    );
     expect(html).toContain(`Made by <a href="${MADE_BY.url}?`);
     expect(html).toContain(">No Handoff</a>");
+  });
+
+  it("links Autoelektričar in the page's language, English where it has no such page, no UTM", () => {
+    const auto = (code: (typeof LANGS)[number]["code"]) =>
+      hrefs(renderCrossPromo(code)).filter((h) => h.includes("autoelektricar"));
+    expect(auto("sr")).toEqual(["https://autoelektricar.serbito.rs/"]);
+    expect(auto("ru")).toEqual(["https://autoelektricar.serbito.rs/ru"]);
+    expect(auto("en")).toEqual(["https://autoelektricar.serbito.rs/en"]);
+    expect(auto("de")).toEqual(["https://autoelektricar.serbito.rs/en"]);
   });
 
   it("is plain static markup: no script, no inline handlers, ampersands escaped", () => {
@@ -71,6 +84,7 @@ describe('"Other projects" cross-promo block (SERBITO-264)', () => {
       const html = renderCrossPromo(code);
       expect(html).toContain(`${t(code, "crosspromo.title")}:`);
       expect(html).toContain(t(code, "crosspromo.serbito"));
+      expect(html).toContain(t(code, "crosspromo.auto"));
       expect(html).toContain(">No Handoff</a>");
       expect(html).not.toContain("{name}");
     }
@@ -95,7 +109,7 @@ describe('"Other projects" cross-promo block (SERBITO-264)', () => {
       expect(out, page).toContain(renderCrossPromo(pageLang(src)));
       for (const p of OTHER_PROJECTS) {
         expect(out, `${page} -> ${p.name}`).toContain(
-          `href="${projectHref(p).replace(/&/g, "&amp;")}"`,
+          `href="${projectHref(p, pageLang(src)).replace(/&/g, "&amp;")}"`,
         );
       }
     }

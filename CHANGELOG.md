@@ -14,6 +14,9 @@ tags `vX.Y.Z`. `scripts/changelog.ts` parses this file for the release script, a
 
 ## [Unreleased]
 
+### Added
+- The "Other projects" line has a new link: Autoelektričar, car diagnostics and an auto electrician in Novi Sad.
+
 ## [0.74.0] - 2026-12-10
 
 ### Security
