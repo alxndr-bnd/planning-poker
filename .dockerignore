@@ -11,3 +11,4 @@ _bmad-output
 .playwright-mcp
 coverage
 .vitest
+.venv

@@ -1,0 +1,2 @@
+# Python dev tools for this Node project (installed into .venv, see README).
+pre-commit==4.7.0

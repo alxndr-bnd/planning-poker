@@ -7,3 +7,6 @@ dist/
 
 # Playwright MCP artifacts
 .playwright-mcp/
+
+# Python venv for dev tools (pre-commit)
+.venv/
