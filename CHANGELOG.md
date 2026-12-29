@@ -14,6 +14,9 @@ tags `vX.Y.Z`. `scripts/changelog.ts` parses this file for the release script, a
 
 ## [Unreleased]
 
+### Added
+- The "Other projects" line has a new link: Serbito Booking, online booking for small businesses.
+
 ## [0.75.0] - 2026-12-28
 
 ### Added

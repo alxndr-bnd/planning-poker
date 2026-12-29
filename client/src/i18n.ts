@@ -97,6 +97,7 @@ export const EN = {
   "crosspromo.javi": "Delivery notifications for small businesses in Serbia",
   "crosspromo.serbito": "Classifieds in Serbia",
   "crosspromo.auto": "Car diagnostics and auto electrician in Novi Sad",
+  "crosspromo.booking": "Online booking for small businesses",
   "crosspromo.madeBy": "Made by {name}",
 } as const;
 

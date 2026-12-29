@@ -49,6 +49,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.javi": "Notificaciones de entrega para pequeñas empresas en Serbia",
     "crosspromo.serbito": "Anuncios clasificados en Serbia",
     "crosspromo.auto": "Diagnóstico de coches y electricista de automóviles en Novi Sad",
+    "crosspromo.booking": "Reservas online para pequeños negocios",
     "crosspromo.madeBy": "Hecho por {name}",
   },
   de: {
@@ -94,6 +95,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.javi": "Lieferbenachrichtigungen für kleine Unternehmen in Serbien",
     "crosspromo.serbito": "Kleinanzeigen in Serbien",
     "crosspromo.auto": "Fahrzeugdiagnose und Autoelektrik in Novi Sad",
+    "crosspromo.booking": "Online-Terminbuchung für kleine Unternehmen",
     "crosspromo.madeBy": "Entwickelt von {name}",
   },
   fr: {
@@ -139,6 +141,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.javi": "Notifications de livraison pour les petites entreprises en Serbie",
     "crosspromo.serbito": "Petites annonces en Serbie",
     "crosspromo.auto": "Diagnostic automobile et électricien auto à Novi Sad",
+    "crosspromo.booking": "Prise de rendez-vous en ligne pour les petites entreprises",
     "crosspromo.madeBy": "Réalisé par {name}",
   },
   pt: {
@@ -184,6 +187,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.javi": "Notificações de entrega para pequenas empresas na Sérvia",
     "crosspromo.serbito": "Classificados na Sérvia",
     "crosspromo.auto": "Diagnóstico automotivo e autoelétrica em Novi Sad",
+    "crosspromo.booking": "Agendamento online para pequenos negócios",
     "crosspromo.madeBy": "Feito por {name}",
   },
   ru: {
@@ -260,6 +264,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.javi": "Уведомления о доставке для малого бизнеса в Сербии",
     "crosspromo.serbito": "Объявления в Сербии",
     "crosspromo.auto": "Диагностика машин и автоэлектрик в Нови-Саде",
+    "crosspromo.booking": "Онлайн-запись клиентов для малого бизнеса",
     "crosspromo.madeBy": "Сделано в {name}",
   },
   sr: {
@@ -305,6 +310,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.javi": "Obaveštenja o dostavi za mala preduzeća u Srbiji",
     "crosspromo.serbito": "Mali oglasi u Srbiji",
     "crosspromo.auto": "Dijagnostika automobila i autoelektrika u Novom Sadu",
+    "crosspromo.booking": "Online zakazivanje termina za mali biznis",
     "crosspromo.madeBy": "Napravio {name}",
   },
   ja: {
@@ -350,6 +356,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.javi": "セルビアの小規模事業者向け配達通知",
     "crosspromo.serbito": "セルビアのクラシファイド広告",
     "crosspromo.auto": "ノヴィ・サドの自動車診断・電装サービス",
+    "crosspromo.booking": "小規模ビジネス向けのオンライン予約",
     "crosspromo.madeBy": "制作: {name}",
   },
   zh: {
@@ -395,6 +402,7 @@ export const TRANSLATIONS: Partial<
     "crosspromo.javi": "面向塞尔维亚小企业的配送通知",
     "crosspromo.serbito": "塞尔维亚分类信息",
     "crosspromo.auto": "诺维萨德的汽车检测与汽车电路维修",
+    "crosspromo.booking": "面向小型企业的在线预约",
     "crosspromo.madeBy": "由 {name} 打造",
   },
 };

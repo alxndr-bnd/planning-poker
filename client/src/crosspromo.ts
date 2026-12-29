@@ -30,8 +30,8 @@ export const OTHER_PROJECTS: readonly Project[] = [
   { name: "Serbito GTD", url: "https://gtd.serbito.rs/", blurb: "crosspromo.gtd" },
   { name: "Javi", url: "https://javi.serbito.rs/", blurb: "crosspromo.javi", utm: JAVI_UTM },
   { name: "Serbito", url: "https://serbito.rs/", blurb: "crosspromo.serbito" },
-  // Clean URLs on purpose: the site reads no UTM (cookieless analytics), and Google should
-  // find its canonical pages, in the reader's language, not a copy with a query string.
+  // The next two have clean URLs on purpose: the sites read no UTM, and Google should find
+  // their canonical pages, in the reader's language, not a copy with a query string.
   {
     name: "Autoelektričar",
     url: "https://autoelektricar.serbito.rs/en",
@@ -40,6 +40,13 @@ export const OTHER_PROJECTS: readonly Project[] = [
       ru: "https://autoelektricar.serbito.rs/ru",
     },
     blurb: "crosspromo.auto",
+    utm: "",
+  },
+  {
+    name: "Serbito Booking",
+    url: "https://booking.serbito.rs/en",
+    urls: { sr: "https://booking.serbito.rs/", ru: "https://booking.serbito.rs/ru" },
+    blurb: "crosspromo.booking",
     utm: "",
   },
 ];
