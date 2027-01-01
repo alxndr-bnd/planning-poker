@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@pp/shared": "*",
-    "@sentry/node": "^11.28.0",
+    "@sentry/node": "^11.29.0",
     "ws": "^8.23.4"
   },
   "devDependencies": {
